@@ -1,0 +1,501 @@
+id_venda,data_venda,empreendimento,cidade,tipologia,area_m2,valor_tabela,valor_venda,forma_pagamento,corretor,imobiliaria,origem_lead,dias_para_fechar,comissao_pct
+1,2023-01-03,Residencial Atlântico,Itapema,Studio,32.7,404294.63,404164.24,Financiamento,Fernanda Alves,Prime Realty,Instagram,58,4.6
+2,2023-01-03,Mirante Sul,Porto Belo,3 Quartos,114.2,1177359.5,1175313.8,Financiamento,Igor Pereira,Sul Brasil Negócios,Indicação,31,5.1
+3,2023-01-06,Jardins de Itapema,Itapema,2 Quartos,71.7,619271.07,612267.9,Financiamento,Paula Araújo,Direto com Corretor,Portal,62,3.4
+4,2023-01-15,Residencial Atlântico,Itapema,2 Quartos,60.2,770728.77,760989.79,Financiamento,Fernanda Alves,Prime Realty,Indicação,21,5.8
+5,2023-01-15,Grand Maré,Itapema,3 Quartos,124.7,1893644.73,1839491.19,Financiamento,Lucas Ferreira,Sul Brasil Negócios,WhatsApp,35,5.4
+6,2023-01-18,Grand Maré,Itapema,3 Quartos,111.1,1641528.53,1624476.28,Financiamento,Igor Pereira,Atlântica Imóveis,Indicação,33,5.2
+7,2023-01-19,Grand Maré,Itapema,Cobertura,133.9,2218502.29,2164517.8,Financiamento,Eduardo Lima,Atlântica Imóveis,Stand,22,5.1
+8,2023-01-20,Residencial Atlântico,Itapema,1 Quarto,52.4,670078.31,643882.83,Financiamento,Bruno Santos,Oceano Imobiliária,Instagram,76,5.5
+9,2023-01-24,Edifício Brisa,Itapema,1 Quarto,39.1,401817.57,395301.43,Financiamento,Igor Pereira,Atlântica Imóveis,WhatsApp,15,5.1
+10,2023-01-24,Grand Maré,Itapema,Cobertura,187.9,3152713.12,3077857.43,Parcelamento direto,Helena Martins,Viva Imob,Indicação,8,6.0
+11,2023-01-24,Jardins de Itapema,Itapema,1 Quarto,38.9,382962.33,374308.72,Financiamento,Fernanda Alves,Oceano Imobiliária,WhatsApp,45,6.0
+12,2023-01-27,Residencial Atlântico,Itapema,1 Quarto,40.5,521792.54,506134.9,Financiamento,Carlos Mendes,Atlântica Imóveis,WhatsApp,37,5.7
+13,2023-01-29,Residencial Atlântico,Itapema,Studio,37.9,516269.14,513843.37,Financiamento,Paula Araújo,Costa Sul Imobiliária,Stand,13,4.9
+14,2023-01-29,Jardins de Itapema,Itapema,Studio,37.5,337985.13,331152.27,Parcelamento direto,Mariana Dias,Prime Realty,Instagram,65,5.9
+15,2023-01-31,Mirante Sul,Porto Belo,1 Quarto,40.8,419475.57,412746.51,Financiamento,Ana Oliveira,Costa Sul Imobiliária,Stand,21,5.7
+16,2023-01-31,Ocean Tower,Balneário Camboriú,2 Quartos,78.6,1996539.81,1950006.82,Parcelamento direto,Rafael Nunes,Direto com Corretor,WhatsApp,23,3.7
+17,2023-02-02,Residencial Atlântico,Itapema,Studio,32.7,399740.0,385793.67,Financiamento,Daniela Costa,Litoral Imóveis,Stand,15,5.8
+18,2023-02-02,Villa Portofino,Balneário Camboriú,Cobertura,120.9,3519237.11,3381637.85,Financiamento,Ana Oliveira,Oceano Imobiliária,WhatsApp,23,5.5
+19,2023-02-06,Ocean Tower,Balneário Camboriú,2 Quartos,73.9,1474834.93,1338716.18,À vista,Juliana Souza,Atlântica Imóveis,WhatsApp,37,5.3
+20,2023-02-08,Jardins de Itapema,Itapema,Studio,35.6,356268.83,345353.45,Parcelamento direto,Ana Oliveira,Oceano Imobiliária,Indicação,21,5.8
+21,2023-02-09,Villa Portofino,Balneário Camboriú,3 Quartos,95.9,2876590.86,2605367.75,À vista,Rafael Nunes,Atlântica Imóveis,WhatsApp,43,4.6
+22,2023-02-10,Residencial Atlântico,Itapema,1 Quarto,45.6,513853.67,499427.37,Financiamento,Daniela Costa,Litoral Imóveis,Indicação,17,5.5
+23,2023-02-14,Mirante Sul,Porto Belo,1 Quarto,50.7,534708.34,495077.35,À vista,Bruno Santos,Oceano Imobiliária,Instagram,78,5.9
+24,2023-02-14,Jardins de Itapema,Itapema,1 Quarto,53.6,528412.11,516330.25,Financiamento,Bruno Santos,Litoral Imóveis,Stand,14,4.7
+25,2023-02-14,Villa Portofino,Balneário Camboriú,Cobertura,146.7,4140369.93,4082938.05,Financiamento,Fernanda Alves,Viva Imob,WhatsApp,34,4.9
+26,2023-02-19,Grand Maré,Itapema,3 Quartos,112.7,1960750.19,1949313.65,Financiamento,Ana Oliveira,Ponto Nobre,Indicação,14,5.8
+27,2023-02-21,Ocean Tower,Balneário Camboriú,2 Quartos,83.7,2107677.28,2025886.74,Financiamento,Igor Pereira,Oceano Imobiliária,Indicação,24,5.6
+28,2023-02-22,Edifício Brisa,Itapema,1 Quarto,48.0,482722.82,480275.25,Financiamento,Gabriel Rocha,Oceano Imobiliária,Portal,71,5.0
+29,2023-02-23,Jardins de Itapema,Itapema,2 Quartos,66.7,605821.84,584345.92,Parcelamento direto,Fernanda Alves,Viva Imob,Portal,65,5.8
+30,2023-02-24,Jardins de Itapema,Itapema,2 Quartos,77.5,748599.36,740269.22,Financiamento,Paula Araújo,Litoral Imóveis,WhatsApp,36,4.7
+31,2023-02-24,Ocean Tower,Balneário Camboriú,Cobertura,149.9,3325291.16,3106760.63,À vista,Fernanda Alves,Prime Realty,WhatsApp,48,5.5
+32,2023-02-24,Edifício Brisa,Itapema,1 Quarto,50.3,585534.96,570802.31,Financiamento,Juliana Souza,Sul Brasil Negócios,Portal,50,5.9
+33,2023-02-24,Jardins de Itapema,Itapema,1 Quarto,41.5,419552.81,412978.4,Financiamento,Lucas Ferreira,Litoral Imóveis,WhatsApp,37,5.1
+34,2023-02-25,Ocean Tower,Balneário Camboriú,2 Quartos,81.7,1719804.89,1697285.58,Financiamento,Helena Martins,Viva Imob,Indicação,31,5.9
+35,2023-02-28,Edifício Brisa,Itapema,1 Quarto,46.3,509949.36,504244.89,Financiamento,Juliana Souza,Atlântica Imóveis,Stand,17,5.3
+36,2023-03-02,Mirante Sul,Porto Belo,2 Quartos,72.3,724415.78,694285.59,Parcelamento direto,Lucas Ferreira,Elite Imóveis,WhatsApp,49,5.7
+37,2023-03-04,Jardins de Itapema,Itapema,2 Quartos,67.2,737123.88,713397.69,Financiamento,Lucas Ferreira,Sul Brasil Negócios,Indicação,23,4.6
+38,2023-03-04,Ocean Tower,Balneário Camboriú,Cobertura,155.7,3958472.29,3871174.72,Financiamento,Fernanda Alves,Costa Sul Imobiliária,WhatsApp,34,4.9
+39,2023-03-06,Grand Maré,Itapema,2 Quartos,79.1,1377097.99,1353942.81,Financiamento,Rafael Nunes,Sul Brasil Negócios,Stand,14,5.9
+40,2023-03-08,Edifício Brisa,Itapema,1 Quarto,48.9,505315.76,498621.98,Financiamento,Bruno Santos,Ponto Nobre,Indicação,20,5.9
+41,2023-03-14,Ocean Tower,Balneário Camboriú,2 Quartos,75.7,1899782.86,1874317.44,Financiamento,Nathan Ribeiro,Sul Brasil Negócios,Instagram,98,5.3
+42,2023-03-19,Jardins de Itapema,Itapema,1 Quarto,48.4,431092.72,415978.61,Parcelamento direto,Gabriel Rocha,Litoral Imóveis,Stand,23,6.0
+43,2023-03-20,Ocean Tower,Balneário Camboriú,3 Quartos,122.2,2489919.63,2375544.84,Parcelamento direto,Gabriel Rocha,Litoral Imóveis,Stand,5,4.6
+44,2023-03-22,Ocean Tower,Balneário Camboriú,2 Quartos,74.5,1806310.94,1678681.11,À vista,Mariana Dias,Sul Brasil Negócios,Indicação,33,6.0
+45,2023-03-23,Ocean Tower,Balneário Camboriú,Cobertura,166.7,3847080.8,3730849.1,Parcelamento direto,Mariana Dias,Viva Imob,Indicação,33,5.1
+46,2023-03-24,Grand Maré,Itapema,Cobertura,146.6,2279791.22,2224505.32,Financiamento,Igor Pereira,Costa Sul Imobiliária,Indicação,21,6.0
+47,2023-03-29,Grand Maré,Itapema,Cobertura,173.4,2689276.23,2595231.66,Financiamento,Carlos Mendes,Elite Imóveis,Indicação,39,5.2
+48,2023-04-01,Mirante Sul,Porto Belo,1 Quarto,48.8,480452.63,457590.76,Parcelamento direto,Gabriel Rocha,Oceano Imobiliária,Portal,93,4.6
+49,2023-04-01,Jardins de Itapema,Itapema,2 Quartos,76.2,842781.79,815939.83,Financiamento,Bruno Santos,Litoral Imóveis,Portal,57,5.3
+50,2023-04-14,Villa Portofino,Balneário Camboriú,Cobertura,152.3,4180792.64,4046796.35,Financiamento,Helena Martins,Prime Realty,WhatsApp,29,5.2
+51,2023-04-19,Residencial Atlântico,Itapema,Studio,30.1,357854.3,338886.23,Parcelamento direto,Paula Araújo,Prime Realty,Portal,84,5.8
+52,2023-04-26,Edifício Brisa,Itapema,1 Quarto,51.9,633798.26,618639.89,Financiamento,Lucas Ferreira,Viva Imob,Indicação,32,5.8
+53,2023-04-28,Ocean Tower,Balneário Camboriú,Cobertura,193.6,4511625.81,4125665.27,À vista,Paula Araújo,Costa Sul Imobiliária,Portal,86,5.1
+54,2023-04-28,Jardins de Itapema,Itapema,1 Quarto,44.2,473852.63,455793.36,Financiamento,Carlos Mendes,Elite Imóveis,WhatsApp,25,5.2
+55,2023-05-01,Residencial Atlântico,Itapema,1 Quarto,39.2,463220.45,459250.9,Financiamento,Carlos Mendes,Elite Imóveis,Stand,12,4.9
+56,2023-05-02,Villa Portofino,Balneário Camboriú,3 Quartos,119.8,3827709.19,3567318.03,Parcelamento direto,Fernanda Alves,Sul Brasil Negócios,Stand,27,5.0
+57,2023-05-03,Ocean Tower,Balneário Camboriú,3 Quartos,105.9,2356331.9,2096419.17,À vista,Fernanda Alves,Viva Imob,Instagram,86,5.3
+58,2023-05-10,Edifício Brisa,Itapema,1 Quarto,50.0,604846.41,575310.28,Parcelamento direto,Juliana Souza,Ponto Nobre,Instagram,73,5.5
+59,2023-05-11,Villa Portofino,Balneário Camboriú,3 Quartos,107.3,3175583.96,2825776.92,À vista,Carlos Mendes,Viva Imob,Indicação,29,5.7
+60,2023-05-13,Grand Maré,Itapema,2 Quartos,77.4,1157084.91,1132802.5,Financiamento,Mariana Dias,Ponto Nobre,WhatsApp,21,4.7
+61,2023-05-15,Ocean Tower,Balneário Camboriú,2 Quartos,62.0,1578847.02,1518432.32,Financiamento,Bruno Santos,Costa Sul Imobiliária,Indicação,22,5.5
+62,2023-05-16,Villa Portofino,Balneário Camboriú,Cobertura,137.0,4047482.11,3836435.9,Parcelamento direto,Carlos Mendes,Atlântica Imóveis,Portal,51,5.6
+63,2023-05-21,Residencial Atlântico,Itapema,2 Quartos,76.3,953155.53,904159.52,Parcelamento direto,Carlos Mendes,Sul Brasil Negócios,WhatsApp,26,5.8
+64,2023-05-26,Grand Maré,Itapema,Cobertura,129.6,2146536.54,2111066.55,Financiamento,Paula Araújo,Costa Sul Imobiliária,Portal,41,4.8
+65,2023-05-27,Ocean Tower,Balneário Camboriú,3 Quartos,115.8,2744816.61,2528111.3,À vista,Fernanda Alves,Viva Imob,Indicação,15,5.0
+66,2023-05-31,Grand Maré,Itapema,3 Quartos,117.0,1918696.58,1849942.18,Parcelamento direto,Bruno Santos,Prime Realty,Portal,65,5.0
+67,2023-06-04,Grand Maré,Itapema,Cobertura,177.9,3158523.98,2968288.03,Parcelamento direto,Fernanda Alves,Prime Realty,WhatsApp,50,5.2
+68,2023-06-10,Edifício Brisa,Itapema,1 Quarto,39.7,433046.08,393049.16,À vista,Juliana Souza,Elite Imóveis,Stand,13,5.7
+69,2023-06-10,Mirante Sul,Porto Belo,1 Quarto,39.3,444886.43,435042.94,Parcelamento direto,Bruno Santos,Litoral Imóveis,WhatsApp,30,4.7
+70,2023-06-13,Edifício Brisa,Itapema,2 Quartos,71.1,874371.35,858845.72,Financiamento,Helena Martins,Litoral Imóveis,WhatsApp,49,5.2
+71,2023-06-13,Ocean Tower,Balneário Camboriú,2 Quartos,62.4,1612653.99,1609181.92,Financiamento,Nathan Ribeiro,Sul Brasil Negócios,Stand,20,6.0
+72,2023-06-25,Jardins de Itapema,Itapema,Studio,29.5,286857.43,273646.0,Parcelamento direto,Fernanda Alves,Direto com Corretor,Portal,48,3.1
+73,2023-06-29,Grand Maré,Itapema,3 Quartos,94.0,1642860.91,1601411.24,Financiamento,Nathan Ribeiro,Oceano Imobiliária,WhatsApp,35,6.0
+74,2023-07-02,Villa Portofino,Balneário Camboriú,Cobertura,187.8,6086752.39,5398491.05,À vista,Ana Oliveira,Litoral Imóveis,WhatsApp,27,5.7
+75,2023-07-04,Villa Portofino,Balneário Camboriú,3 Quartos,85.9,2550984.74,2488318.8,Financiamento,Nathan Ribeiro,Costa Sul Imobiliária,Indicação,33,5.8
+76,2023-07-05,Ocean Tower,Balneário Camboriú,2 Quartos,64.1,1530572.75,1434367.74,Parcelamento direto,Lucas Ferreira,Ponto Nobre,WhatsApp,33,4.5
+77,2023-07-05,Jardins de Itapema,Itapema,1 Quarto,54.1,527815.5,517245.8,Financiamento,Mariana Dias,Elite Imóveis,Indicação,22,5.4
+78,2023-07-08,Villa Portofino,Balneário Camboriú,3 Quartos,127.8,3947614.95,3844981.48,Parcelamento direto,Paula Araújo,Elite Imóveis,Portal,38,5.5
+79,2023-07-15,Mirante Sul,Porto Belo,2 Quartos,83.0,993669.32,967491.69,Parcelamento direto,Paula Araújo,Costa Sul Imobiliária,Indicação,21,5.6
+80,2023-07-15,Edifício Brisa,Itapema,1 Quarto,50.4,603572.08,571030.74,À vista,Nathan Ribeiro,Viva Imob,Indicação,9,5.7
+81,2023-07-17,Villa Portofino,Balneário Camboriú,3 Quartos,124.5,3756005.67,3663384.45,Parcelamento direto,Lucas Ferreira,Costa Sul Imobiliária,Instagram,49,5.3
+82,2023-07-20,Edifício Brisa,Itapema,2 Quartos,79.1,1024061.53,929970.28,À vista,Igor Pereira,Sul Brasil Negócios,Indicação,10,4.5
+83,2023-07-25,Jardins de Itapema,Itapema,1 Quarto,53.4,483179.26,466428.21,Parcelamento direto,Fernanda Alves,Sul Brasil Negócios,Portal,32,5.3
+84,2023-07-30,Grand Maré,Itapema,2 Quartos,75.1,1284464.77,1275363.25,Financiamento,Nathan Ribeiro,Direto com Corretor,Stand,12,3.8
+85,2023-07-30,Jardins de Itapema,Itapema,Studio,29.2,308263.7,293887.12,Parcelamento direto,Gabriel Rocha,Elite Imóveis,Stand,8,6.0
+86,2023-08-01,Grand Maré,Itapema,2 Quartos,76.4,1344800.09,1331492.14,Financiamento,Eduardo Lima,Direto com Corretor,WhatsApp,51,3.0
+87,2023-08-04,Villa Portofino,Balneário Camboriú,3 Quartos,90.4,2647040.44,2543533.66,Financiamento,Mariana Dias,Costa Sul Imobiliária,Portal,54,6.0
+88,2023-08-10,Residencial Atlântico,Itapema,1 Quarto,41.8,580667.06,573578.49,Financiamento,Nathan Ribeiro,Ponto Nobre,Indicação,20,4.9
+89,2023-08-12,Grand Maré,Itapema,Cobertura,123.5,2129200.85,2031103.11,Parcelamento direto,Helena Martins,Litoral Imóveis,Portal,60,5.2
+90,2023-08-12,Grand Maré,Itapema,3 Quartos,106.0,1670429.24,1605975.08,Financiamento,Daniela Costa,Direto com Corretor,Indicação,24,3.4
+91,2023-08-14,Ocean Tower,Balneário Camboriú,3 Quartos,103.8,2403979.7,2355725.14,Financiamento,Juliana Souza,Direto com Corretor,WhatsApp,32,4.1
+92,2023-08-17,Edifício Brisa,Itapema,1 Quarto,41.8,523387.58,504709.35,Financiamento,Bruno Santos,Elite Imóveis,Stand,20,5.3
+93,2023-08-20,Villa Portofino,Balneário Camboriú,3 Quartos,102.7,2963382.22,2721103.05,À vista,Rafael Nunes,Ponto Nobre,WhatsApp,44,5.5
+94,2023-08-22,Residencial Atlântico,Itapema,1 Quarto,49.5,654479.79,646405.62,Financiamento,Daniela Costa,Sul Brasil Negócios,Instagram,85,5.9
+95,2023-08-22,Mirante Sul,Porto Belo,2 Quartos,75.4,874478.12,843983.11,Parcelamento direto,Juliana Souza,Elite Imóveis,Portal,58,5.0
+96,2023-08-22,Residencial Atlântico,Itapema,Studio,35.6,507771.36,501443.04,Financiamento,Fernanda Alves,Costa Sul Imobiliária,WhatsApp,47,5.6
+97,2023-08-23,Villa Portofino,Balneário Camboriú,3 Quartos,94.3,2741342.99,2725820.76,Financiamento,Mariana Dias,Atlântica Imóveis,Stand,10,4.8
+98,2023-08-24,Edifício Brisa,Itapema,1 Quarto,49.5,538815.98,521468.45,Parcelamento direto,Carlos Mendes,Oceano Imobiliária,Indicação,15,5.3
+99,2023-08-25,Villa Portofino,Balneário Camboriú,3 Quartos,87.0,2858510.84,2804569.07,Financiamento,Gabriel Rocha,Costa Sul Imobiliária,Indicação,28,5.7
+100,2023-09-01,Residencial Atlântico,Itapema,1 Quarto,44.3,642050.7,632661.19,Financiamento,Carlos Mendes,Ponto Nobre,WhatsApp,41,5.1
+101,2023-09-03,Mirante Sul,Porto Belo,3 Quartos,98.7,1119223.84,1109597.58,Financiamento,Paula Araújo,Viva Imob,Portal,40,5.1
+102,2023-09-11,Villa Portofino,Balneário Camboriú,3 Quartos,107.3,3140281.45,3049572.97,Financiamento,Bruno Santos,Viva Imob,Stand,19,5.1
+103,2023-09-15,Edifício Brisa,Itapema,2 Quartos,80.1,939740.5,913831.86,Financiamento,Fernanda Alves,Costa Sul Imobiliária,Indicação,14,4.6
+104,2023-09-16,Mirante Sul,Porto Belo,3 Quartos,101.5,1067799.45,1041954.65,Financiamento,Lucas Ferreira,Direto com Corretor,Instagram,40,3.9
+105,2023-09-20,Mirante Sul,Porto Belo,2 Quartos,72.0,788139.02,775726.87,Financiamento,Lucas Ferreira,Costa Sul Imobiliária,Stand,21,5.0
+106,2023-09-21,Mirante Sul,Porto Belo,2 Quartos,63.1,757849.16,670932.03,À vista,Gabriel Rocha,Sul Brasil Negócios,Stand,21,5.1
+107,2023-09-25,Edifício Brisa,Itapema,2 Quartos,83.2,967051.22,931935.1,Parcelamento direto,Helena Martins,Atlântica Imóveis,Indicação,30,5.7
+108,2023-09-26,Residencial Atlântico,Itapema,2 Quartos,72.6,858537.0,807362.74,Parcelamento direto,Gabriel Rocha,Atlântica Imóveis,WhatsApp,22,4.6
+109,2023-09-27,Grand Maré,Itapema,Cobertura,163.3,2853379.95,2752227.86,Parcelamento direto,Mariana Dias,Oceano Imobiliária,Instagram,20,5.7
+110,2023-09-29,Grand Maré,Itapema,Cobertura,199.9,2871593.37,2853008.09,Financiamento,Helena Martins,Elite Imóveis,WhatsApp,48,5.7
+111,2023-10-03,Residencial Atlântico,Itapema,2 Quartos,73.8,909013.05,882920.3,Financiamento,Daniela Costa,Atlântica Imóveis,Stand,15,4.6
+112,2023-10-03,Jardins de Itapema,Itapema,Studio,35.8,369446.02,346342.09,À vista,Juliana Souza,Viva Imob,Indicação,22,4.6
+113,2023-10-06,Villa Portofino,Balneário Camboriú,3 Quartos,106.6,2990631.11,2952454.19,Financiamento,Mariana Dias,Direto com Corretor,Instagram,74,3.4
+114,2023-10-07,Mirante Sul,Porto Belo,3 Quartos,98.3,1104145.03,1064970.93,Financiamento,Nathan Ribeiro,Viva Imob,Instagram,46,4.5
+115,2023-10-07,Ocean Tower,Balneário Camboriú,Cobertura,120.7,3185562.03,3045864.45,Parcelamento direto,Ana Oliveira,Sul Brasil Negócios,WhatsApp,45,5.4
+116,2023-10-09,Edifício Brisa,Itapema,2 Quartos,63.0,753592.34,749698.21,Financiamento,Igor Pereira,Ponto Nobre,Stand,17,5.8
+117,2023-10-09,Mirante Sul,Porto Belo,1 Quarto,51.0,567545.0,564803.86,Financiamento,Carlos Mendes,Sul Brasil Negócios,Indicação,12,5.1
+118,2023-10-12,Ocean Tower,Balneário Camboriú,2 Quartos,69.0,1681939.21,1615804.56,Financiamento,Carlos Mendes,Elite Imóveis,WhatsApp,46,5.6
+119,2023-10-13,Grand Maré,Itapema,3 Quartos,114.6,1970313.88,1923620.88,Parcelamento direto,Juliana Souza,Direto com Corretor,Stand,1,4.3
+120,2023-10-14,Villa Portofino,Balneário Camboriú,Cobertura,148.1,4439119.02,4295338.98,Parcelamento direto,Lucas Ferreira,Prime Realty,Indicação,28,5.4
+121,2023-10-14,Jardins de Itapema,Itapema,1 Quarto,55.0,535739.39,527418.82,Financiamento,Ana Oliveira,Elite Imóveis,WhatsApp,27,5.6
+122,2023-10-17,Residencial Atlântico,Itapema,2 Quartos,74.9,988502.37,953672.93,Parcelamento direto,Mariana Dias,Viva Imob,Indicação,41,4.7
+123,2023-10-23,Jardins de Itapema,Itapema,1 Quarto,53.8,530444.43,518420.4,Financiamento,Paula Araújo,Sul Brasil Negócios,WhatsApp,23,5.6
+124,2023-10-27,Edifício Brisa,Itapema,2 Quartos,77.4,847954.31,811975.55,Parcelamento direto,Ana Oliveira,Prime Realty,Portal,54,5.9
+125,2023-10-27,Mirante Sul,Porto Belo,2 Quartos,61.8,670048.08,647493.21,Financiamento,Paula Araújo,Sul Brasil Negócios,WhatsApp,50,4.9
+126,2023-11-01,Grand Maré,Itapema,Cobertura,178.7,2781190.95,2724408.82,Financiamento,Gabriel Rocha,Viva Imob,Stand,8,5.7
+127,2023-11-01,Residencial Atlântico,Itapema,Studio,33.6,415705.01,388588.21,Parcelamento direto,Juliana Souza,Litoral Imóveis,Stand,12,5.9
+128,2023-11-02,Mirante Sul,Porto Belo,2 Quartos,74.6,745748.47,692369.22,À vista,Rafael Nunes,Litoral Imóveis,WhatsApp,37,4.7
+129,2023-11-02,Edifício Brisa,Itapema,1 Quarto,54.9,598921.98,568786.69,Parcelamento direto,Nathan Ribeiro,Elite Imóveis,Indicação,32,5.3
+130,2023-11-04,Villa Portofino,Balneário Camboriú,3 Quartos,126.3,3689651.77,3591929.84,Financiamento,Carlos Mendes,Elite Imóveis,WhatsApp,48,5.5
+131,2023-11-09,Edifício Brisa,Itapema,2 Quartos,84.0,930087.43,900858.13,Financiamento,Mariana Dias,Sul Brasil Negócios,Indicação,21,5.0
+132,2023-11-11,Jardins de Itapema,Itapema,1 Quarto,38.6,359920.45,356293.78,Financiamento,Bruno Santos,Elite Imóveis,WhatsApp,45,5.2
+133,2023-11-12,Ocean Tower,Balneário Camboriú,Cobertura,189.9,4366150.01,4231763.16,Financiamento,Bruno Santos,Oceano Imobiliária,WhatsApp,48,5.2
+134,2023-11-12,Jardins de Itapema,Itapema,2 Quartos,71.8,775462.59,743778.86,Parcelamento direto,Helena Martins,Ponto Nobre,Portal,54,6.0
+135,2023-11-13,Jardins de Itapema,Itapema,Studio,35.8,383261.19,370235.29,Parcelamento direto,Mariana Dias,Viva Imob,Indicação,30,5.2
+136,2023-11-14,Residencial Atlântico,Itapema,Studio,27.1,320962.49,309011.79,Financiamento,Nathan Ribeiro,Litoral Imóveis,Portal,34,5.7
+137,2023-11-15,Villa Portofino,Balneário Camboriú,3 Quartos,115.3,3342994.57,3278051.99,Financiamento,Helena Martins,Sul Brasil Negócios,Indicação,33,5.6
+138,2023-11-15,Ocean Tower,Balneário Camboriú,Cobertura,170.7,4453535.33,4441757.5,Financiamento,Mariana Dias,Sul Brasil Negócios,WhatsApp,37,4.6
+139,2023-11-20,Edifício Brisa,Itapema,2 Quartos,76.0,900624.46,870172.4,Financiamento,Daniela Costa,Sul Brasil Negócios,WhatsApp,44,4.7
+140,2023-11-20,Villa Portofino,Balneário Camboriú,3 Quartos,93.3,3104717.48,2943073.98,À vista,Fernanda Alves,Sul Brasil Negócios,Instagram,93,5.0
+141,2023-11-21,Mirante Sul,Porto Belo,1 Quarto,40.2,434176.1,426725.2,Financiamento,Helena Martins,Sul Brasil Negócios,Portal,83,5.3
+142,2023-11-24,Villa Portofino,Balneário Camboriú,Cobertura,135.2,3812836.56,3647585.34,Parcelamento direto,Rafael Nunes,Atlântica Imóveis,Stand,21,5.2
+143,2023-11-27,Villa Portofino,Balneário Camboriú,3 Quartos,128.5,4195193.19,4189178.95,Financiamento,Nathan Ribeiro,Atlântica Imóveis,Indicação,40,5.6
+144,2023-11-28,Villa Portofino,Balneário Camboriú,Cobertura,182.9,6043178.12,5877700.32,Financiamento,Ana Oliveira,Costa Sul Imobiliária,Stand,6,5.7
+145,2023-11-30,Grand Maré,Itapema,Cobertura,137.7,2099022.71,1992662.25,Parcelamento direto,Paula Araújo,Oceano Imobiliária,WhatsApp,22,5.6
+146,2023-12-02,Residencial Atlântico,Itapema,2 Quartos,60.6,763412.99,734153.73,Financiamento,Gabriel Rocha,Ponto Nobre,Portal,74,5.5
+147,2023-12-02,Residencial Atlântico,Itapema,Studio,26.5,345564.57,338324.06,Financiamento,Gabriel Rocha,Oceano Imobiliária,WhatsApp,40,4.7
+148,2023-12-04,Ocean Tower,Balneário Camboriú,2 Quartos,61.3,1423264.25,1365673.29,Parcelamento direto,Igor Pereira,Oceano Imobiliária,Indicação,24,4.6
+149,2023-12-04,Villa Portofino,Balneário Camboriú,3 Quartos,91.0,3003702.57,2958511.14,Financiamento,Carlos Mendes,Litoral Imóveis,WhatsApp,36,5.9
+150,2023-12-06,Grand Maré,Itapema,3 Quartos,92.2,1547550.48,1493559.84,Financiamento,Carlos Mendes,Direto com Corretor,Instagram,28,3.1
+151,2023-12-07,Ocean Tower,Balneário Camboriú,3 Quartos,100.8,2368170.96,2227415.17,Parcelamento direto,Juliana Souza,Ponto Nobre,Indicação,42,4.9
+152,2023-12-08,Jardins de Itapema,Itapema,2 Quartos,61.5,713072.7,701206.38,Financiamento,Juliana Souza,Direto com Corretor,WhatsApp,47,4.0
+153,2023-12-10,Edifício Brisa,Itapema,2 Quartos,74.9,812501.23,808204.29,Financiamento,Ana Oliveira,Ponto Nobre,Stand,24,5.7
+154,2023-12-12,Villa Portofino,Balneário Camboriú,3 Quartos,92.7,2948549.21,2839803.83,Parcelamento direto,Rafael Nunes,Elite Imóveis,Portal,57,5.9
+155,2023-12-14,Edifício Brisa,Itapema,2 Quartos,72.3,783743.53,770542.08,Financiamento,Helena Martins,Prime Realty,Stand,26,5.2
+156,2023-12-16,Residencial Atlântico,Itapema,Studio,26.5,359011.22,358104.93,Financiamento,Daniela Costa,Sul Brasil Negócios,Indicação,33,5.1
+157,2023-12-18,Villa Portofino,Balneário Camboriú,Cobertura,186.6,6357905.58,5664169.67,À vista,Daniela Costa,Sul Brasil Negócios,Stand,8,5.3
+158,2023-12-21,Ocean Tower,Balneário Camboriú,3 Quartos,91.3,2118223.63,2113681.2,Financiamento,Fernanda Alves,Litoral Imóveis,Stand,17,5.3
+159,2023-12-23,Ocean Tower,Balneário Camboriú,3 Quartos,110.0,2706736.13,2552090.78,À vista,Nathan Ribeiro,Costa Sul Imobiliária,Portal,4,4.6
+160,2023-12-24,Edifício Brisa,Itapema,2 Quartos,68.1,830016.42,794868.12,Parcelamento direto,Bruno Santos,Sul Brasil Negócios,WhatsApp,4,5.8
+161,2023-12-25,Mirante Sul,Porto Belo,1 Quarto,53.9,528444.76,497056.18,Parcelamento direto,Carlos Mendes,Atlântica Imóveis,WhatsApp,51,4.7
+162,2023-12-25,Ocean Tower,Balneário Camboriú,2 Quartos,65.0,1641248.13,1584952.78,Parcelamento direto,Ana Oliveira,Elite Imóveis,Stand,12,5.5
+163,2023-12-26,Jardins de Itapema,Itapema,2 Quartos,67.4,652298.74,587629.46,À vista,Juliana Souza,Sul Brasil Negócios,WhatsApp,25,5.7
+164,2023-12-27,Residencial Atlântico,Itapema,1 Quarto,46.8,556054.96,546161.17,Financiamento,Juliana Souza,Viva Imob,Stand,10,5.6
+165,2023-12-29,Residencial Atlântico,Itapema,Studio,34.6,440545.34,414063.39,Parcelamento direto,Paula Araújo,Ponto Nobre,Indicação,32,5.7
+166,2023-12-29,Grand Maré,Itapema,Cobertura,185.2,2776196.43,2708883.57,Financiamento,Fernanda Alves,Oceano Imobiliária,WhatsApp,20,5.5
+167,2024-01-01,Residencial Atlântico,Itapema,2 Quartos,67.5,927058.25,921390.61,Financiamento,Nathan Ribeiro,Costa Sul Imobiliária,Stand,18,5.7
+168,2024-01-01,Grand Maré,Itapema,2 Quartos,72.1,1080054.54,1043924.58,Financiamento,Lucas Ferreira,Direto com Corretor,Stand,13,4.1
+169,2024-01-03,Residencial Atlântico,Itapema,2 Quartos,63.7,782926.92,757396.79,Financiamento,Eduardo Lima,Sul Brasil Negócios,Portal,72,4.9
+170,2024-01-04,Residencial Atlântico,Itapema,2 Quartos,81.8,1119039.17,1078179.51,Financiamento,Carlos Mendes,Ponto Nobre,Stand,15,4.5
+171,2024-01-04,Residencial Atlântico,Itapema,2 Quartos,60.2,715862.26,700821.59,Financiamento,Lucas Ferreira,Direto com Corretor,Stand,14,3.1
+172,2024-01-06,Grand Maré,Itapema,2 Quartos,60.1,1063637.36,973404.82,À vista,Helena Martins,Oceano Imobiliária,WhatsApp,54,5.4
+173,2024-01-07,Mirante Sul,Porto Belo,2 Quartos,75.3,908391.04,857190.55,Parcelamento direto,Rafael Nunes,Costa Sul Imobiliária,Stand,1,5.2
+174,2024-01-08,Grand Maré,Itapema,3 Quartos,107.6,1949923.39,1860411.95,Parcelamento direto,Eduardo Lima,Costa Sul Imobiliária,Indicação,32,5.9
+175,2024-01-10,Grand Maré,Itapema,Cobertura,151.1,2572714.22,2529179.9,Financiamento,Helena Martins,Oceano Imobiliária,WhatsApp,39,5.5
+176,2024-01-10,Edifício Brisa,Itapema,1 Quarto,41.8,475517.81,456010.34,Parcelamento direto,Rafael Nunes,Viva Imob,Stand,8,4.7
+177,2024-01-12,Mirante Sul,Porto Belo,2 Quartos,64.9,664086.54,622506.38,Parcelamento direto,Paula Araújo,Oceano Imobiliária,Stand,7,5.3
+178,2024-01-14,Ocean Tower,Balneário Camboriú,3 Quartos,127.1,2730247.1,2681459.17,Financiamento,Eduardo Lima,Viva Imob,Indicação,25,5.6
+179,2024-01-14,Jardins de Itapema,Itapema,1 Quarto,38.6,442132.57,427312.03,Financiamento,Eduardo Lima,Viva Imob,Instagram,36,4.6
+180,2024-01-14,Jardins de Itapema,Itapema,Studio,28.3,295997.13,280623.33,Parcelamento direto,Rafael Nunes,Atlântica Imóveis,WhatsApp,28,5.7
+181,2024-01-16,Edifício Brisa,Itapema,2 Quartos,61.1,805663.11,777307.22,Parcelamento direto,Igor Pereira,Direto com Corretor,Indicação,10,4.2
+182,2024-01-17,Edifício Brisa,Itapema,2 Quartos,74.2,963349.78,930359.04,Financiamento,Rafael Nunes,Sul Brasil Negócios,WhatsApp,29,5.5
+183,2024-01-18,Grand Maré,Itapema,3 Quartos,90.1,1563776.83,1503357.72,Financiamento,Fernanda Alves,Elite Imóveis,Stand,15,5.1
+184,2024-01-18,Villa Portofino,Balneário Camboriú,3 Quartos,114.7,3493210.22,3477373.58,Financiamento,Lucas Ferreira,Direto com Corretor,Stand,20,3.9
+185,2024-01-21,Villa Portofino,Balneário Camboriú,3 Quartos,106.6,3616550.81,3478106.39,Financiamento,Ana Oliveira,Ponto Nobre,Instagram,88,5.9
+186,2024-01-21,Mirante Sul,Porto Belo,2 Quartos,81.0,824390.81,780283.18,Parcelamento direto,Carlos Mendes,Litoral Imóveis,Portal,44,4.5
+187,2024-01-23,Mirante Sul,Porto Belo,1 Quarto,52.2,583211.62,569711.33,Financiamento,Lucas Ferreira,Viva Imob,Stand,21,5.5
+188,2024-01-25,Jardins de Itapema,Itapema,1 Quarto,44.0,454897.9,444567.82,Parcelamento direto,Lucas Ferreira,Prime Realty,Portal,47,4.7
+189,2024-01-27,Jardins de Itapema,Itapema,1 Quarto,46.3,520304.44,506861.79,Financiamento,Helena Martins,Direto com Corretor,WhatsApp,42,4.0
+190,2024-01-27,Mirante Sul,Porto Belo,1 Quarto,52.7,562425.63,519815.51,À vista,Rafael Nunes,Sul Brasil Negócios,WhatsApp,44,6.0
+191,2024-01-27,Ocean Tower,Balneário Camboriú,2 Quartos,75.8,1792071.49,1623087.41,À vista,Mariana Dias,Ponto Nobre,Portal,62,5.4
+192,2024-01-28,Ocean Tower,Balneário Camboriú,2 Quartos,70.5,1633118.18,1572806.11,Financiamento,Helena Martins,Oceano Imobiliária,Portal,19,5.5
+193,2024-01-29,Edifício Brisa,Itapema,2 Quartos,65.6,896012.05,885654.0,Financiamento,Daniela Costa,Direto com Corretor,Indicação,10,3.5
+194,2024-01-30,Grand Maré,Itapema,2 Quartos,66.2,1093975.19,1033553.08,Parcelamento direto,Eduardo Lima,Viva Imob,WhatsApp,17,4.7
+195,2024-02-03,Ocean Tower,Balneário Camboriú,3 Quartos,103.0,2308194.49,2225777.19,Financiamento,Paula Araújo,Prime Realty,WhatsApp,21,4.8
+196,2024-02-04,Grand Maré,Itapema,3 Quartos,93.8,1409014.48,1333134.58,Parcelamento direto,Bruno Santos,Oceano Imobiliária,Stand,22,5.2
+197,2024-02-05,Grand Maré,Itapema,3 Quartos,85.3,1390176.5,1335967.27,Parcelamento direto,Paula Araújo,Viva Imob,Stand,11,5.1
+198,2024-02-05,Villa Portofino,Balneário Camboriú,3 Quartos,91.8,3167862.76,2889381.76,À vista,Lucas Ferreira,Litoral Imóveis,Instagram,54,4.5
+199,2024-02-06,Ocean Tower,Balneário Camboriú,Cobertura,186.7,4579330.79,4453885.22,Financiamento,Eduardo Lima,Direto com Corretor,Instagram,51,3.3
+200,2024-02-08,Residencial Atlântico,Itapema,2 Quartos,83.0,1144449.2,1138744.11,Financiamento,Rafael Nunes,Atlântica Imóveis,Stand,17,5.5
+201,2024-02-10,Villa Portofino,Balneário Camboriú,3 Quartos,114.1,3920506.93,3828098.65,Parcelamento direto,Carlos Mendes,Atlântica Imóveis,Stand,22,5.2
+202,2024-02-13,Villa Portofino,Balneário Camboriú,3 Quartos,95.7,2972907.58,2627030.62,À vista,Helena Martins,Atlântica Imóveis,WhatsApp,43,5.6
+203,2024-02-15,Grand Maré,Itapema,Cobertura,159.4,2439004.27,2363591.9,Parcelamento direto,Lucas Ferreira,Prime Realty,Instagram,67,4.6
+204,2024-02-16,Ocean Tower,Balneário Camboriú,Cobertura,172.0,4164160.5,4144005.26,Financiamento,Daniela Costa,Prime Realty,Indicação,20,4.8
+205,2024-02-21,Grand Maré,Itapema,3 Quartos,104.7,1841472.59,1623957.34,À vista,Juliana Souza,Ponto Nobre,WhatsApp,32,5.0
+206,2024-02-22,Residencial Atlântico,Itapema,1 Quarto,51.8,627952.21,592174.87,Parcelamento direto,Paula Araújo,Ponto Nobre,WhatsApp,38,5.3
+207,2024-02-23,Grand Maré,Itapema,Cobertura,145.7,2315980.5,2255883.46,Financiamento,Eduardo Lima,Atlântica Imóveis,Stand,21,5.7
+208,2024-02-25,Mirante Sul,Porto Belo,3 Quartos,94.3,982423.99,946636.27,Parcelamento direto,Carlos Mendes,Elite Imóveis,Portal,78,5.8
+209,2024-02-28,Mirante Sul,Porto Belo,1 Quarto,52.2,564125.38,549461.55,Parcelamento direto,Bruno Santos,Direto com Corretor,WhatsApp,36,3.1
+210,2024-02-29,Ocean Tower,Balneário Camboriú,3 Quartos,87.0,2065539.5,2002299.09,Parcelamento direto,Lucas Ferreira,Ponto Nobre,WhatsApp,34,5.0
+211,2024-02-29,Residencial Atlântico,Itapema,2 Quartos,82.0,1165717.63,1030293.23,À vista,Lucas Ferreira,Viva Imob,WhatsApp,44,5.4
+212,2024-03-06,Villa Portofino,Balneário Camboriú,Cobertura,157.2,4867200.72,4775077.03,Financiamento,Rafael Nunes,Costa Sul Imobiliária,WhatsApp,48,4.9
+213,2024-03-09,Edifício Brisa,Itapema,2 Quartos,68.4,860451.55,843747.16,Financiamento,Fernanda Alves,Litoral Imóveis,Portal,34,5.4
+214,2024-03-14,Villa Portofino,Balneário Camboriú,Cobertura,194.6,6414060.02,5816927.76,À vista,Juliana Souza,Ponto Nobre,Indicação,24,5.5
+215,2024-03-19,Ocean Tower,Balneário Camboriú,3 Quartos,92.7,2478143.09,2399376.2,Financiamento,Paula Araújo,Costa Sul Imobiliária,WhatsApp,42,5.3
+216,2024-03-25,Mirante Sul,Porto Belo,2 Quartos,68.9,839906.57,815713.05,Parcelamento direto,Juliana Souza,Viva Imob,WhatsApp,26,4.5
+217,2024-03-28,Grand Maré,Itapema,3 Quartos,91.9,1646776.22,1619384.03,Financiamento,Igor Pereira,Direto com Corretor,WhatsApp,12,4.2
+218,2024-03-28,Ocean Tower,Balneário Camboriú,3 Quartos,119.8,3033277.28,2991422.01,Financiamento,Ana Oliveira,Direto com Corretor,Portal,83,3.6
+219,2024-03-31,Mirante Sul,Porto Belo,2 Quartos,69.3,805988.16,787214.32,Financiamento,Eduardo Lima,Prime Realty,Portal,89,5.2
+220,2024-03-31,Jardins de Itapema,Itapema,1 Quarto,53.4,595809.26,575660.92,Financiamento,Paula Araújo,Oceano Imobiliária,Indicação,23,4.6
+221,2024-04-01,Edifício Brisa,Itapema,2 Quartos,72.2,891508.84,873613.16,Financiamento,Carlos Mendes,Direto com Corretor,Indicação,38,3.3
+222,2024-04-06,Edifício Brisa,Itapema,2 Quartos,66.9,742066.85,727634.34,Financiamento,Igor Pereira,Prime Realty,Stand,2,5.8
+223,2024-04-07,Mirante Sul,Porto Belo,1 Quarto,49.1,602660.72,587790.05,Parcelamento direto,Gabriel Rocha,Sul Brasil Negócios,Stand,13,4.6
+224,2024-04-11,Jardins de Itapema,Itapema,1 Quarto,51.2,525474.21,499069.68,Parcelamento direto,Bruno Santos,Ponto Nobre,Stand,21,5.2
+225,2024-04-15,Mirante Sul,Porto Belo,3 Quartos,107.0,1355979.09,1310581.51,Financiamento,Eduardo Lima,Litoral Imóveis,WhatsApp,21,5.6
+226,2024-04-16,Edifício Brisa,Itapema,1 Quarto,48.8,624919.2,606898.32,Financiamento,Lucas Ferreira,Costa Sul Imobiliária,WhatsApp,16,5.9
+227,2024-04-27,Mirante Sul,Porto Belo,2 Quartos,64.9,789325.85,754872.29,Parcelamento direto,Ana Oliveira,Costa Sul Imobiliária,Stand,22,4.7
+228,2024-04-28,Edifício Brisa,Itapema,1 Quarto,40.8,480938.08,430324.13,À vista,Ana Oliveira,Litoral Imóveis,Stand,18,5.5
+229,2024-04-30,Jardins de Itapema,Itapema,2 Quartos,77.2,904880.71,889383.11,Financiamento,Juliana Souza,Costa Sul Imobiliária,WhatsApp,43,5.4
+230,2024-05-01,Mirante Sul,Porto Belo,3 Quartos,97.9,1154914.0,1109436.11,Parcelamento direto,Nathan Ribeiro,Viva Imob,Instagram,108,4.8
+231,2024-05-04,Residencial Atlântico,Itapema,2 Quartos,67.1,862908.3,844264.23,Financiamento,Carlos Mendes,Costa Sul Imobiliária,Indicação,20,4.6
+232,2024-05-08,Edifício Brisa,Itapema,1 Quarto,38.9,485384.85,459798.76,Parcelamento direto,Helena Martins,Atlântica Imóveis,Stand,19,5.8
+233,2024-05-08,Villa Portofino,Balneário Camboriú,3 Quartos,108.8,3863093.42,3605439.69,Parcelamento direto,Carlos Mendes,Sul Brasil Negócios,WhatsApp,26,5.4
+234,2024-05-12,Mirante Sul,Porto Belo,2 Quartos,81.3,946732.15,834194.95,À vista,Nathan Ribeiro,Litoral Imóveis,Indicação,17,5.3
+235,2024-05-14,Grand Maré,Itapema,3 Quartos,93.6,1635190.7,1591326.03,Parcelamento direto,Bruno Santos,Atlântica Imóveis,WhatsApp,20,5.8
+236,2024-05-15,Grand Maré,Itapema,3 Quartos,122.5,2193589.46,2106966.1,Financiamento,Lucas Ferreira,Oceano Imobiliária,Portal,65,5.7
+237,2024-05-20,Mirante Sul,Porto Belo,1 Quarto,48.3,593369.73,569808.48,Parcelamento direto,Mariana Dias,Elite Imóveis,Stand,15,5.3
+238,2024-05-20,Ocean Tower,Balneário Camboriú,Cobertura,137.8,3811178.56,3560830.87,Parcelamento direto,Rafael Nunes,Litoral Imóveis,Stand,36,5.6
+239,2024-05-23,Edifício Brisa,Itapema,2 Quartos,71.3,813525.89,790746.7,Financiamento,Mariana Dias,Oceano Imobiliária,Indicação,32,5.6
+240,2024-05-27,Jardins de Itapema,Itapema,2 Quartos,64.1,676666.42,657734.88,Financiamento,Daniela Costa,Sul Brasil Negócios,WhatsApp,59,5.6
+241,2024-05-28,Jardins de Itapema,Itapema,2 Quartos,72.2,749830.91,677934.79,À vista,Bruno Santos,Atlântica Imóveis,WhatsApp,43,5.2
+242,2024-05-31,Mirante Sul,Porto Belo,2 Quartos,81.6,1004775.13,893390.06,À vista,Helena Martins,Sul Brasil Negócios,Portal,26,5.2
+243,2024-06-02,Edifício Brisa,Itapema,1 Quarto,50.8,681724.82,661088.97,Parcelamento direto,Rafael Nunes,Ponto Nobre,Indicação,25,5.0
+244,2024-06-04,Ocean Tower,Balneário Camboriú,3 Quartos,128.2,2827817.15,2630113.84,À vista,Ana Oliveira,Oceano Imobiliária,Portal,54,6.0
+245,2024-06-08,Grand Maré,Itapema,Cobertura,177.4,2679657.98,2538205.62,Parcelamento direto,Rafael Nunes,Prime Realty,Stand,11,5.6
+246,2024-06-11,Residencial Atlântico,Itapema,1 Quarto,51.2,682420.16,680780.75,Financiamento,Paula Araújo,Atlântica Imóveis,Indicação,12,4.6
+247,2024-06-12,Jardins de Itapema,Itapema,Studio,26.1,287458.58,277608.82,Financiamento,Igor Pereira,Direto com Corretor,Instagram,108,3.9
+248,2024-06-15,Residencial Atlântico,Itapema,Studio,29.2,437957.93,411053.47,À vista,Eduardo Lima,Viva Imob,Stand,21,4.9
+249,2024-06-16,Villa Portofino,Balneário Camboriú,Cobertura,147.5,4625128.37,4499401.5,Financiamento,Juliana Souza,Ponto Nobre,Stand,7,5.5
+250,2024-06-17,Ocean Tower,Balneário Camboriú,Cobertura,133.5,2994425.05,2813427.66,Parcelamento direto,Juliana Souza,Litoral Imóveis,Indicação,18,4.6
+251,2024-06-26,Villa Portofino,Balneário Camboriú,3 Quartos,95.5,3299104.78,3041821.2,À vista,Rafael Nunes,Ponto Nobre,WhatsApp,31,4.8
+252,2024-06-27,Villa Portofino,Balneário Camboriú,Cobertura,147.7,5074870.46,4875075.68,Financiamento,Bruno Santos,Sul Brasil Negócios,WhatsApp,36,5.2
+253,2024-07-04,Grand Maré,Itapema,Cobertura,173.4,2685540.14,2627376.82,Financiamento,Nathan Ribeiro,Elite Imóveis,Indicação,36,4.6
+254,2024-07-05,Mirante Sul,Porto Belo,1 Quarto,46.0,547969.49,532037.57,Parcelamento direto,Juliana Souza,Sul Brasil Negócios,WhatsApp,29,5.0
+255,2024-07-12,Edifício Brisa,Itapema,1 Quarto,42.3,546251.43,531496.28,Financiamento,Daniela Costa,Elite Imóveis,WhatsApp,31,5.3
+256,2024-07-14,Villa Portofino,Balneário Camboriú,Cobertura,191.7,6018180.33,5832082.71,Financiamento,Carlos Mendes,Atlântica Imóveis,Portal,59,5.9
+257,2024-07-14,Grand Maré,Itapema,2 Quartos,63.3,966419.33,917279.49,Parcelamento direto,Juliana Souza,Elite Imóveis,WhatsApp,27,4.5
+258,2024-07-25,Villa Portofino,Balneário Camboriú,Cobertura,174.4,6103741.68,6097003.02,Financiamento,Rafael Nunes,Atlântica Imóveis,Indicação,17,5.9
+259,2024-07-26,Residencial Atlântico,Itapema,2 Quartos,82.2,1023603.65,993235.95,Financiamento,Lucas Ferreira,Prime Realty,WhatsApp,30,5.3
+260,2024-07-28,Mirante Sul,Porto Belo,2 Quartos,71.5,758909.84,732001.66,Financiamento,Juliana Souza,Costa Sul Imobiliária,WhatsApp,23,4.8
+261,2024-08-01,Residencial Atlântico,Itapema,1 Quarto,39.1,606398.44,585502.15,Financiamento,Eduardo Lima,Atlântica Imóveis,Indicação,22,5.3
+262,2024-08-02,Villa Portofino,Balneário Camboriú,Cobertura,161.1,5221421.31,5159509.04,Financiamento,Lucas Ferreira,Ponto Nobre,Indicação,29,6.0
+263,2024-08-04,Mirante Sul,Porto Belo,2 Quartos,77.3,829206.0,811856.13,Financiamento,Gabriel Rocha,Ponto Nobre,Instagram,71,5.4
+264,2024-08-05,Ocean Tower,Balneário Camboriú,3 Quartos,93.3,2112716.72,2019997.06,Parcelamento direto,Paula Araújo,Prime Realty,Stand,24,4.6
+265,2024-08-12,Jardins de Itapema,Itapema,Studio,29.0,316602.14,307230.55,Financiamento,Daniela Costa,Ponto Nobre,Stand,24,5.6
+266,2024-08-14,Ocean Tower,Balneário Camboriú,Cobertura,179.4,4865867.29,4843832.5,Financiamento,Bruno Santos,Atlântica Imóveis,WhatsApp,40,5.7
+267,2024-08-18,Jardins de Itapema,Itapema,1 Quarto,45.2,450923.17,421832.04,Parcelamento direto,Ana Oliveira,Costa Sul Imobiliária,WhatsApp,42,4.8
+268,2024-08-19,Edifício Brisa,Itapema,2 Quartos,71.5,894234.17,892283.07,Financiamento,Igor Pereira,Costa Sul Imobiliária,Stand,14,5.5
+269,2024-09-04,Villa Portofino,Balneário Camboriú,Cobertura,176.7,5470680.95,5260508.93,Parcelamento direto,Lucas Ferreira,Prime Realty,Instagram,60,5.4
+270,2024-09-06,Mirante Sul,Porto Belo,1 Quarto,38.2,457370.82,455541.68,Financiamento,Igor Pereira,Ponto Nobre,Stand,20,4.6
+271,2024-09-08,Villa Portofino,Balneário Camboriú,Cobertura,125.8,4305497.84,4140685.5,Financiamento,Igor Pereira,Prime Realty,WhatsApp,33,4.7
+272,2024-09-08,Jardins de Itapema,Itapema,2 Quartos,69.1,770118.21,765691.03,Financiamento,Carlos Mendes,Oceano Imobiliária,Indicação,27,5.9
+273,2024-09-10,Residencial Atlântico,Itapema,Studio,25.6,317174.78,308989.76,Parcelamento direto,Daniela Costa,Oceano Imobiliária,Portal,25,5.6
+274,2024-09-12,Jardins de Itapema,Itapema,2 Quartos,62.3,694903.27,678209.72,Parcelamento direto,Helena Martins,Atlântica Imóveis,WhatsApp,26,4.8
+275,2024-09-19,Edifício Brisa,Itapema,2 Quartos,73.8,910378.28,867117.63,Parcelamento direto,Fernanda Alves,Direto com Corretor,Indicação,29,3.4
+276,2024-09-24,Grand Maré,Itapema,3 Quartos,127.6,2226127.18,2213877.66,Financiamento,Bruno Santos,Atlântica Imóveis,WhatsApp,52,5.8
+277,2024-09-28,Villa Portofino,Balneário Camboriú,Cobertura,120.6,3655786.4,3611345.3,Financiamento,Juliana Souza,Ponto Nobre,Stand,8,5.7
+278,2024-09-29,Edifício Brisa,Itapema,2 Quartos,61.3,697168.84,681466.65,Parcelamento direto,Gabriel Rocha,Litoral Imóveis,Portal,29,5.8
+279,2024-10-01,Villa Portofino,Balneário Camboriú,3 Quartos,92.0,2997124.22,2884714.98,Parcelamento direto,Igor Pereira,Viva Imob,Portal,50,5.1
+280,2024-10-01,Mirante Sul,Porto Belo,2 Quartos,76.0,825252.24,815792.63,Financiamento,Igor Pereira,Viva Imob,WhatsApp,30,4.7
+281,2024-10-01,Grand Maré,Itapema,Cobertura,180.7,3406314.76,3015968.53,À vista,Nathan Ribeiro,Direto com Corretor,Stand,22,3.1
+282,2024-10-01,Edifício Brisa,Itapema,1 Quarto,46.0,593115.65,575706.17,Financiamento,Gabriel Rocha,Viva Imob,Instagram,76,4.6
+283,2024-10-04,Villa Portofino,Balneário Camboriú,3 Quartos,94.0,3170612.51,3126820.82,Financiamento,Lucas Ferreira,Costa Sul Imobiliária,Instagram,32,5.3
+284,2024-10-07,Edifício Brisa,Itapema,2 Quartos,70.3,934087.15,900298.84,Parcelamento direto,Daniela Costa,Elite Imóveis,Stand,13,5.1
+285,2024-10-08,Villa Portofino,Balneário Camboriú,3 Quartos,93.6,3245142.39,3168610.65,Financiamento,Nathan Ribeiro,Oceano Imobiliária,Stand,29,4.9
+286,2024-10-08,Residencial Atlântico,Itapema,Studio,32.5,437619.75,411454.84,Parcelamento direto,Bruno Santos,Costa Sul Imobiliária,Indicação,29,4.5
+287,2024-10-09,Residencial Atlântico,Itapema,1 Quarto,45.5,608281.19,606914.45,Financiamento,Igor Pereira,Prime Realty,Indicação,22,5.7
+288,2024-10-10,Ocean Tower,Balneário Camboriú,3 Quartos,101.6,2428316.63,2298941.59,Parcelamento direto,Fernanda Alves,Costa Sul Imobiliária,Stand,11,5.0
+289,2024-10-14,Residencial Atlântico,Itapema,Studio,29.4,452402.06,451044.81,Financiamento,Rafael Nunes,Prime Realty,Indicação,34,6.0
+290,2024-10-15,Residencial Atlântico,Itapema,1 Quarto,45.6,584995.7,517032.69,À vista,Paula Araújo,Elite Imóveis,Stand,20,5.9
+291,2024-10-16,Jardins de Itapema,Itapema,Studio,32.1,339105.65,336969.21,Financiamento,Mariana Dias,Costa Sul Imobiliária,WhatsApp,1,5.3
+292,2024-10-21,Villa Portofino,Balneário Camboriú,3 Quartos,85.8,2477293.35,2399721.16,Parcelamento direto,Rafael Nunes,Viva Imob,Indicação,34,5.0
+293,2024-10-22,Grand Maré,Itapema,Cobertura,195.9,3693074.21,3499339.18,Parcelamento direto,Carlos Mendes,Oceano Imobiliária,WhatsApp,54,4.8
+294,2024-10-22,Mirante Sul,Porto Belo,2 Quartos,74.1,886954.9,837723.42,Parcelamento direto,Lucas Ferreira,Oceano Imobiliária,Indicação,6,5.8
+295,2024-10-23,Jardins de Itapema,Itapema,Studio,34.7,391521.8,358756.88,À vista,Eduardo Lima,Ponto Nobre,Stand,25,6.0
+296,2024-10-25,Residencial Atlântico,Itapema,2 Quartos,68.3,937773.11,901758.39,Financiamento,Paula Araújo,Costa Sul Imobiliária,Indicação,29,5.8
+297,2024-10-27,Residencial Atlântico,Itapema,Studio,31.2,423762.47,420867.3,Financiamento,Nathan Ribeiro,Viva Imob,WhatsApp,17,4.7
+298,2024-10-29,Residencial Atlântico,Itapema,1 Quarto,41.9,552837.84,548416.11,Financiamento,Rafael Nunes,Ponto Nobre,Portal,47,5.2
+299,2024-10-30,Edifício Brisa,Itapema,1 Quarto,41.3,555309.27,538691.43,Financiamento,Carlos Mendes,Elite Imóveis,Stand,4,5.0
+300,2024-11-01,Jardins de Itapema,Itapema,Studio,26.2,315211.44,294671.38,Parcelamento direto,Lucas Ferreira,Litoral Imóveis,WhatsApp,19,5.5
+301,2024-11-03,Jardins de Itapema,Itapema,2 Quartos,80.7,954061.94,933973.47,Financiamento,Lucas Ferreira,Sul Brasil Negócios,Stand,20,4.5
+302,2024-11-09,Residencial Atlântico,Itapema,2 Quartos,71.9,958455.74,945502.55,Financiamento,Nathan Ribeiro,Atlântica Imóveis,Indicação,17,5.8
+303,2024-11-10,Ocean Tower,Balneário Camboriú,3 Quartos,101.1,2494824.86,2477284.23,Financiamento,Juliana Souza,Prime Realty,WhatsApp,39,5.3
+304,2024-11-11,Edifício Brisa,Itapema,2 Quartos,80.3,957879.79,916469.55,Parcelamento direto,Mariana Dias,Direto com Corretor,WhatsApp,36,4.2
+305,2024-11-13,Residencial Atlântico,Itapema,Studio,29.3,433829.54,417427.42,Financiamento,Paula Araújo,Oceano Imobiliária,Portal,52,4.6
+306,2024-11-17,Mirante Sul,Porto Belo,1 Quarto,49.4,543362.82,542831.95,Financiamento,Daniela Costa,Direto com Corretor,WhatsApp,36,4.3
+307,2024-11-17,Jardins de Itapema,Itapema,2 Quartos,73.1,896577.98,820104.46,À vista,Eduardo Lima,Ponto Nobre,WhatsApp,35,5.0
+308,2024-11-18,Edifício Brisa,Itapema,1 Quarto,42.2,489739.61,487623.26,Financiamento,Ana Oliveira,Litoral Imóveis,Stand,24,5.6
+309,2024-11-21,Villa Portofino,Balneário Camboriú,Cobertura,187.9,5559210.16,5508461.7,Financiamento,Fernanda Alves,Atlântica Imóveis,WhatsApp,42,5.4
+310,2024-11-23,Residencial Atlântico,Itapema,2 Quartos,76.2,965132.11,871044.71,À vista,Eduardo Lima,Atlântica Imóveis,WhatsApp,56,5.5
+311,2024-11-23,Jardins de Itapema,Itapema,2 Quartos,75.5,832819.58,796095.16,Parcelamento direto,Lucas Ferreira,Sul Brasil Negócios,Portal,70,5.4
+312,2024-11-24,Mirante Sul,Porto Belo,2 Quartos,63.1,806451.97,779092.35,Parcelamento direto,Mariana Dias,Elite Imóveis,Stand,16,5.9
+313,2024-11-26,Mirante Sul,Porto Belo,1 Quarto,39.3,479270.04,475552.75,Financiamento,Nathan Ribeiro,Viva Imob,Stand,25,4.7
+314,2024-11-29,Ocean Tower,Balneário Camboriú,3 Quartos,89.7,2594293.6,2508297.2,Financiamento,Mariana Dias,Costa Sul Imobiliária,Stand,18,5.6
+315,2024-11-30,Jardins de Itapema,Itapema,1 Quarto,47.3,514810.42,456749.38,À vista,Helena Martins,Costa Sul Imobiliária,WhatsApp,48,5.6
+316,2024-12-01,Grand Maré,Itapema,3 Quartos,99.1,1636795.68,1624828.45,Financiamento,Mariana Dias,Ponto Nobre,Stand,21,4.8
+317,2024-12-01,Edifício Brisa,Itapema,1 Quarto,50.7,598010.74,539048.62,À vista,Mariana Dias,Ponto Nobre,Indicação,17,4.8
+318,2024-12-03,Ocean Tower,Balneário Camboriú,3 Quartos,94.5,2579224.67,2491084.71,Financiamento,Eduardo Lima,Direto com Corretor,Indicação,34,3.3
+319,2024-12-04,Residencial Atlântico,Itapema,2 Quartos,76.2,960090.08,893316.49,Parcelamento direto,Igor Pereira,Oceano Imobiliária,WhatsApp,16,5.1
+320,2024-12-05,Edifício Brisa,Itapema,2 Quartos,76.4,1011793.73,1004824.51,Financiamento,Gabriel Rocha,Costa Sul Imobiliária,WhatsApp,29,5.1
+321,2024-12-11,Mirante Sul,Porto Belo,3 Quartos,96.7,1109622.25,1038969.27,Parcelamento direto,Mariana Dias,Prime Realty,WhatsApp,57,4.9
+322,2024-12-13,Mirante Sul,Porto Belo,2 Quartos,65.7,866442.42,852442.22,Financiamento,Ana Oliveira,Atlântica Imóveis,Indicação,13,5.3
+323,2024-12-15,Grand Maré,Itapema,3 Quartos,98.6,1762039.74,1720844.16,Financiamento,Ana Oliveira,Oceano Imobiliária,Instagram,116,5.3
+324,2024-12-21,Villa Portofino,Balneário Camboriú,3 Quartos,110.3,3386467.72,3169458.41,Parcelamento direto,Helena Martins,Oceano Imobiliária,Indicação,6,5.2
+325,2024-12-22,Jardins de Itapema,Itapema,2 Quartos,72.2,896933.12,873906.71,Financiamento,Ana Oliveira,Oceano Imobiliária,Portal,35,5.8
+326,2024-12-24,Grand Maré,Itapema,Cobertura,193.9,3632052.44,3490663.02,Financiamento,Paula Araújo,Costa Sul Imobiliária,Indicação,23,4.7
+327,2024-12-26,Mirante Sul,Porto Belo,3 Quartos,86.9,911097.5,853602.24,Parcelamento direto,Juliana Souza,Sul Brasil Negócios,Stand,13,4.7
+328,2024-12-30,Villa Portofino,Balneário Camboriú,Cobertura,199.0,6642297.21,6098795.01,À vista,Bruno Santos,Atlântica Imóveis,Stand,2,4.8
+329,2024-12-31,Edifício Brisa,Itapema,2 Quartos,71.7,1022597.27,974098.28,Parcelamento direto,Carlos Mendes,Oceano Imobiliária,Indicação,39,5.4
+330,2025-01-02,Villa Portofino,Balneário Camboriú,Cobertura,190.3,5708637.76,5542268.24,Parcelamento direto,Gabriel Rocha,Sul Brasil Negócios,Instagram,66,5.8
+331,2025-01-02,Residencial Atlântico,Itapema,1 Quarto,51.4,698106.11,625803.82,À vista,Helena Martins,Sul Brasil Negócios,Stand,11,5.3
+332,2025-01-03,Jardins de Itapema,Itapema,2 Quartos,70.7,721888.47,687600.01,Parcelamento direto,Igor Pereira,Viva Imob,WhatsApp,18,5.9
+333,2025-01-05,Mirante Sul,Porto Belo,2 Quartos,68.6,829497.55,820524.52,Financiamento,Ana Oliveira,Viva Imob,Stand,28,4.9
+334,2025-01-05,Edifício Brisa,Itapema,1 Quarto,42.0,576956.24,569614.42,Financiamento,Gabriel Rocha,Sul Brasil Negócios,Stand,5,5.2
+335,2025-01-06,Residencial Atlântico,Itapema,Studio,26.1,352442.7,343002.0,Financiamento,Gabriel Rocha,Elite Imóveis,Indicação,13,4.5
+336,2025-01-07,Residencial Atlântico,Itapema,Studio,26.1,366610.06,359095.42,Financiamento,Bruno Santos,Litoral Imóveis,Portal,28,5.7
+337,2025-01-08,Villa Portofino,Balneário Camboriú,3 Quartos,102.6,3396003.94,3262739.39,Financiamento,Eduardo Lima,Litoral Imóveis,Stand,20,4.6
+338,2025-01-09,Residencial Atlântico,Itapema,2 Quartos,73.4,991305.96,944052.44,Parcelamento direto,Mariana Dias,Costa Sul Imobiliária,WhatsApp,32,5.6
+339,2025-01-09,Jardins de Itapema,Itapema,1 Quarto,44.3,485694.67,478868.62,Financiamento,Helena Martins,Oceano Imobiliária,Portal,49,6.0
+340,2025-01-10,Villa Portofino,Balneário Camboriú,Cobertura,189.5,6518079.1,6337073.32,Financiamento,Bruno Santos,Viva Imob,Stand,7,5.4
+341,2025-01-11,Villa Portofino,Balneário Camboriú,3 Quartos,105.9,3641924.14,3634193.21,Financiamento,Bruno Santos,Costa Sul Imobiliária,WhatsApp,69,6.0
+342,2025-01-14,Mirante Sul,Porto Belo,1 Quarto,52.4,599083.11,569130.42,Parcelamento direto,Mariana Dias,Viva Imob,WhatsApp,50,4.8
+343,2025-01-16,Grand Maré,Itapema,3 Quartos,112.5,2136390.58,2068666.68,Parcelamento direto,Daniela Costa,Atlântica Imóveis,Instagram,81,4.8
+344,2025-01-18,Grand Maré,Itapema,3 Quartos,128.0,2441696.53,2308069.12,À vista,Eduardo Lima,Ponto Nobre,Portal,83,5.3
+345,2025-01-18,Jardins de Itapema,Itapema,2 Quartos,77.6,892545.47,868517.89,Parcelamento direto,Fernanda Alves,Ponto Nobre,Stand,19,5.5
+346,2025-01-21,Mirante Sul,Porto Belo,3 Quartos,107.8,1360163.72,1290813.42,Parcelamento direto,Fernanda Alves,Elite Imóveis,Indicação,23,5.6
+347,2025-01-21,Residencial Atlântico,Itapema,2 Quartos,72.1,999699.13,961241.19,Financiamento,Bruno Santos,Costa Sul Imobiliária,WhatsApp,10,5.6
+348,2025-01-22,Jardins de Itapema,Itapema,1 Quarto,39.0,418175.17,389969.03,Parcelamento direto,Paula Araújo,Direto com Corretor,Portal,58,4.5
+349,2025-01-23,Villa Portofino,Balneário Camboriú,3 Quartos,119.9,4463049.27,4431374.85,Financiamento,Lucas Ferreira,Prime Realty,Indicação,31,4.8
+350,2025-01-25,Ocean Tower,Balneário Camboriú,3 Quartos,111.2,3185469.78,3106925.39,Parcelamento direto,Helena Martins,Viva Imob,WhatsApp,38,6.0
+351,2025-01-27,Edifício Brisa,Itapema,1 Quarto,46.2,651678.35,627473.45,Parcelamento direto,Bruno Santos,Costa Sul Imobiliária,Stand,9,5.7
+352,2025-01-29,Residencial Atlântico,Itapema,2 Quartos,81.6,1239531.7,1129545.81,À vista,Juliana Souza,Elite Imóveis,WhatsApp,25,4.9
+353,2025-01-30,Grand Maré,Itapema,3 Quartos,86.1,1689022.99,1627187.46,Financiamento,Daniela Costa,Prime Realty,WhatsApp,36,5.2
+354,2025-01-31,Edifício Brisa,Itapema,1 Quarto,46.9,568091.56,567241.81,Financiamento,Daniela Costa,Prime Realty,Stand,17,4.5
+355,2025-02-07,Mirante Sul,Porto Belo,1 Quarto,47.7,555839.16,536616.16,Financiamento,Nathan Ribeiro,Atlântica Imóveis,WhatsApp,33,5.1
+356,2025-02-09,Jardins de Itapema,Itapema,1 Quarto,39.8,456252.46,447272.88,Financiamento,Ana Oliveira,Costa Sul Imobiliária,WhatsApp,58,5.8
+357,2025-02-11,Edifício Brisa,Itapema,1 Quarto,54.7,675160.42,652042.58,Financiamento,Gabriel Rocha,Litoral Imóveis,Indicação,26,5.2
+358,2025-02-11,Mirante Sul,Porto Belo,1 Quarto,50.9,678627.47,666121.17,Financiamento,Juliana Souza,Litoral Imóveis,Stand,15,4.9
+359,2025-02-12,Jardins de Itapema,Itapema,2 Quartos,81.9,849134.66,827115.19,Parcelamento direto,Igor Pereira,Sul Brasil Negócios,Stand,14,4.5
+360,2025-02-14,Edifício Brisa,Itapema,2 Quartos,74.4,1030316.37,962364.04,À vista,Eduardo Lima,Prime Realty,WhatsApp,16,5.8
+361,2025-02-16,Jardins de Itapema,Itapema,2 Quartos,73.9,880070.56,828322.41,Parcelamento direto,Daniela Costa,Litoral Imóveis,WhatsApp,52,5.1
+362,2025-02-17,Jardins de Itapema,Itapema,1 Quarto,40.8,448620.41,436026.37,Financiamento,Lucas Ferreira,Prime Realty,WhatsApp,44,4.7
+363,2025-02-18,Edifício Brisa,Itapema,2 Quartos,78.8,1129836.62,1083568.61,Parcelamento direto,Mariana Dias,Oceano Imobiliária,WhatsApp,46,4.9
+364,2025-02-18,Grand Maré,Itapema,3 Quartos,110.4,2064535.77,1992787.49,Financiamento,Carlos Mendes,Litoral Imóveis,Stand,10,5.2
+365,2025-02-19,Jardins de Itapema,Itapema,2 Quartos,84.5,962389.19,880431.76,À vista,Juliana Souza,Viva Imob,WhatsApp,44,5.3
+366,2025-02-19,Edifício Brisa,Itapema,2 Quartos,70.2,881583.9,862614.74,Financiamento,Daniela Costa,Ponto Nobre,Indicação,28,5.6
+367,2025-02-20,Villa Portofino,Balneário Camboriú,Cobertura,199.4,6367652.0,6030730.04,Parcelamento direto,Eduardo Lima,Litoral Imóveis,Stand,10,4.6
+368,2025-02-21,Jardins de Itapema,Itapema,2 Quartos,81.8,975497.84,953143.39,Financiamento,Gabriel Rocha,Atlântica Imóveis,Instagram,90,5.0
+369,2025-02-22,Grand Maré,Itapema,Cobertura,176.1,3404432.18,3356348.49,Financiamento,Igor Pereira,Litoral Imóveis,WhatsApp,34,5.1
+370,2025-02-23,Mirante Sul,Porto Belo,1 Quarto,39.8,462608.34,455526.34,Financiamento,Paula Araújo,Costa Sul Imobiliária,WhatsApp,38,5.5
+371,2025-02-25,Grand Maré,Itapema,Cobertura,167.3,3224467.32,3122918.94,Financiamento,Igor Pereira,Ponto Nobre,Indicação,17,5.5
+372,2025-02-27,Ocean Tower,Balneário Camboriú,3 Quartos,120.1,3350175.97,3217143.14,Financiamento,Daniela Costa,Elite Imóveis,Stand,12,5.5
+373,2025-03-02,Ocean Tower,Balneário Camboriú,Cobertura,198.1,4729740.36,4565755.96,Financiamento,Igor Pereira,Prime Realty,Indicação,15,5.9
+374,2025-03-04,Jardins de Itapema,Itapema,1 Quarto,51.0,533753.11,525003.73,Financiamento,Fernanda Alves,Prime Realty,Portal,49,5.9
+375,2025-03-15,Villa Portofino,Balneário Camboriú,3 Quartos,111.7,3812676.1,3728782.1,Financiamento,Mariana Dias,Direto com Corretor,Instagram,48,3.3
+376,2025-03-15,Villa Portofino,Balneário Camboriú,Cobertura,170.2,5570597.92,4982220.76,À vista,Nathan Ribeiro,Prime Realty,Stand,2,5.6
+377,2025-03-20,Ocean Tower,Balneário Camboriú,3 Quartos,118.7,3167392.97,3146194.48,Financiamento,Paula Araújo,Litoral Imóveis,Portal,53,5.6
+378,2025-03-27,Mirante Sul,Porto Belo,3 Quartos,90.9,1000547.63,981022.5,Financiamento,Lucas Ferreira,Elite Imóveis,Indicação,14,4.9
+379,2025-03-28,Grand Maré,Itapema,Cobertura,159.5,3071829.74,2986918.02,Parcelamento direto,Carlos Mendes,Sul Brasil Negócios,Stand,6,5.1
+380,2025-03-31,Jardins de Itapema,Itapema,2 Quartos,84.3,871978.02,858856.69,Financiamento,Helena Martins,Viva Imob,Indicação,22,5.9
+381,2025-04-02,Residencial Atlântico,Itapema,1 Quarto,50.1,717241.86,691345.42,Parcelamento direto,Carlos Mendes,Prime Realty,Portal,34,5.6
+382,2025-04-06,Grand Maré,Itapema,2 Quartos,76.6,1333630.26,1282935.87,Financiamento,Juliana Souza,Oceano Imobiliária,Stand,4,5.5
+383,2025-04-08,Residencial Atlântico,Itapema,1 Quarto,49.4,723989.88,706082.73,Financiamento,Nathan Ribeiro,Elite Imóveis,Portal,42,5.8
+384,2025-04-10,Mirante Sul,Porto Belo,2 Quartos,75.7,962687.97,872280.64,À vista,Gabriel Rocha,Viva Imob,Stand,16,4.9
+385,2025-04-14,Ocean Tower,Balneário Camboriú,3 Quartos,87.8,2531940.98,2453977.88,Financiamento,Mariana Dias,Litoral Imóveis,WhatsApp,16,5.6
+386,2025-04-18,Villa Portofino,Balneário Camboriú,3 Quartos,93.4,3505863.02,3441769.39,Financiamento,Nathan Ribeiro,Ponto Nobre,WhatsApp,45,5.9
+387,2025-04-21,Residencial Atlântico,Itapema,Studio,32.5,434305.31,433624.48,Financiamento,Juliana Souza,Costa Sul Imobiliária,Portal,51,5.9
+388,2025-04-24,Jardins de Itapema,Itapema,Studio,25.9,273418.06,268430.81,Financiamento,Ana Oliveira,Elite Imóveis,WhatsApp,60,5.5
+389,2025-04-26,Villa Portofino,Balneário Camboriú,Cobertura,134.3,4634967.87,4451699.71,Financiamento,Juliana Souza,Viva Imob,WhatsApp,27,5.1
+390,2025-04-27,Ocean Tower,Balneário Camboriú,3 Quartos,103.7,2498735.15,2432258.01,Financiamento,Fernanda Alves,Costa Sul Imobiliária,WhatsApp,29,4.6
+391,2025-05-06,Mirante Sul,Porto Belo,2 Quartos,77.5,1015272.56,978137.9,Financiamento,Bruno Santos,Ponto Nobre,WhatsApp,28,5.0
+392,2025-05-08,Grand Maré,Itapema,3 Quartos,126.2,2203971.5,2096909.62,Parcelamento direto,Bruno Santos,Oceano Imobiliária,WhatsApp,34,4.6
+393,2025-05-09,Grand Maré,Itapema,2 Quartos,74.2,1382948.78,1348360.95,Parcelamento direto,Bruno Santos,Elite Imóveis,WhatsApp,36,5.7
+394,2025-05-13,Residencial Atlântico,Itapema,1 Quarto,38.3,565582.96,544374.72,Parcelamento direto,Lucas Ferreira,Prime Realty,WhatsApp,28,5.5
+395,2025-05-15,Grand Maré,Itapema,2 Quartos,83.9,1473366.77,1389723.52,À vista,Paula Araújo,Viva Imob,WhatsApp,42,5.3
+396,2025-05-18,Mirante Sul,Porto Belo,1 Quarto,42.2,495523.28,476942.93,Financiamento,Mariana Dias,Prime Realty,Portal,39,5.5
+397,2025-05-20,Mirante Sul,Porto Belo,3 Quartos,118.8,1378360.16,1319798.3,Parcelamento direto,Fernanda Alves,Prime Realty,Stand,9,6.0
+398,2025-05-23,Grand Maré,Itapema,2 Quartos,66.9,1209263.97,1096817.58,À vista,Juliana Souza,Ponto Nobre,WhatsApp,9,5.2
+399,2025-05-28,Villa Portofino,Balneário Camboriú,3 Quartos,112.4,4071917.35,3948174.24,Parcelamento direto,Daniela Costa,Atlântica Imóveis,WhatsApp,39,4.6
+400,2025-06-01,Edifício Brisa,Itapema,2 Quartos,79.1,1029461.6,1005978.28,Financiamento,Daniela Costa,Viva Imob,Stand,23,5.6
+401,2025-06-03,Jardins de Itapema,Itapema,1 Quarto,51.8,610410.9,596698.96,Financiamento,Fernanda Alves,Prime Realty,Stand,16,5.8
+402,2025-06-08,Villa Portofino,Balneário Camboriú,3 Quartos,98.9,3591423.61,3498146.62,Parcelamento direto,Mariana Dias,Costa Sul Imobiliária,WhatsApp,31,4.7
+403,2025-06-09,Jardins de Itapema,Itapema,2 Quartos,67.7,758456.58,734043.14,Financiamento,Helena Martins,Atlântica Imóveis,Stand,15,4.5
+404,2025-06-09,Mirante Sul,Porto Belo,2 Quartos,69.6,814235.8,783103.63,Financiamento,Bruno Santos,Oceano Imobiliária,WhatsApp,47,5.9
+405,2025-06-10,Edifício Brisa,Itapema,1 Quarto,44.3,612901.61,572122.66,Parcelamento direto,Gabriel Rocha,Elite Imóveis,WhatsApp,17,4.9
+406,2025-06-21,Edifício Brisa,Itapema,2 Quartos,72.6,960944.31,953268.37,Financiamento,Juliana Souza,Costa Sul Imobiliária,WhatsApp,8,4.6
+407,2025-06-24,Residencial Atlântico,Itapema,2 Quartos,72.0,942216.49,937811.59,Financiamento,Ana Oliveira,Sul Brasil Negócios,WhatsApp,37,5.0
+408,2025-06-25,Mirante Sul,Porto Belo,3 Quartos,128.7,1551757.15,1509893.25,Parcelamento direto,Juliana Souza,Elite Imóveis,Portal,32,4.8
+409,2025-06-26,Residencial Atlântico,Itapema,Studio,31.0,487313.12,468169.2,Financiamento,Helena Martins,Sul Brasil Negócios,WhatsApp,49,5.0
+410,2025-06-28,Ocean Tower,Balneário Camboriú,3 Quartos,129.3,3435184.51,3212798.45,Parcelamento direto,Nathan Ribeiro,Direto com Corretor,Instagram,67,4.0
+411,2025-07-01,Jardins de Itapema,Itapema,2 Quartos,83.0,909174.28,807350.21,À vista,Gabriel Rocha,Prime Realty,Stand,10,5.3
+412,2025-07-02,Villa Portofino,Balneário Camboriú,Cobertura,175.5,6779917.76,6743108.66,Financiamento,Bruno Santos,Direto com Corretor,Indicação,18,4.2
+413,2025-07-08,Grand Maré,Itapema,2 Quartos,80.2,1346377.07,1293153.17,Financiamento,Gabriel Rocha,Ponto Nobre,Instagram,38,5.4
+414,2025-07-10,Grand Maré,Itapema,2 Quartos,70.6,1147859.81,1114300.37,Financiamento,Mariana Dias,Oceano Imobiliária,Indicação,18,5.9
+415,2025-07-11,Villa Portofino,Balneário Camboriú,3 Quartos,128.4,3894239.82,3708635.22,Parcelamento direto,Gabriel Rocha,Elite Imóveis,Stand,20,5.3
+416,2025-07-16,Ocean Tower,Balneário Camboriú,Cobertura,166.2,4174569.36,4121702.99,Financiamento,Juliana Souza,Atlântica Imóveis,Instagram,106,5.9
+417,2025-07-20,Jardins de Itapema,Itapema,2 Quartos,84.9,1008948.23,980960.17,Parcelamento direto,Eduardo Lima,Ponto Nobre,Instagram,68,5.4
+418,2025-07-20,Edifício Brisa,Itapema,1 Quarto,45.8,575386.26,569179.12,Financiamento,Fernanda Alves,Costa Sul Imobiliária,Portal,49,5.4
+419,2025-07-24,Grand Maré,Itapema,3 Quartos,124.2,2564645.35,2296109.62,À vista,Eduardo Lima,Viva Imob,WhatsApp,25,5.1
+420,2025-07-26,Grand Maré,Itapema,2 Quartos,79.8,1618055.69,1597986.89,Financiamento,Gabriel Rocha,Oceano Imobiliária,Stand,13,4.6
+421,2025-07-26,Mirante Sul,Porto Belo,3 Quartos,93.1,1032651.05,991896.84,Financiamento,Fernanda Alves,Litoral Imóveis,Portal,47,4.8
+422,2025-07-30,Mirante Sul,Porto Belo,1 Quarto,45.5,494050.72,479171.93,Parcelamento direto,Mariana Dias,Costa Sul Imobiliária,WhatsApp,26,5.8
+423,2025-08-04,Ocean Tower,Balneário Camboriú,Cobertura,134.8,3795753.16,3791320.89,Financiamento,Juliana Souza,Ponto Nobre,Stand,14,4.8
+424,2025-08-08,Edifício Brisa,Itapema,2 Quartos,78.7,1138111.29,1120821.07,Financiamento,Mariana Dias,Sul Brasil Negócios,Stand,28,4.7
+425,2025-08-16,Villa Portofino,Balneário Camboriú,3 Quartos,115.6,3636954.13,3427669.64,Parcelamento direto,Nathan Ribeiro,Viva Imob,Portal,33,5.9
+426,2025-08-17,Edifício Brisa,Itapema,2 Quartos,71.8,1086623.53,964162.08,À vista,Eduardo Lima,Viva Imob,Stand,12,5.7
+427,2025-08-22,Jardins de Itapema,Itapema,1 Quarto,39.5,470913.3,454233.69,Financiamento,Fernanda Alves,Costa Sul Imobiliária,Stand,14,4.8
+428,2025-08-24,Mirante Sul,Porto Belo,3 Quartos,130.0,1801283.4,1628395.3,À vista,Eduardo Lima,Oceano Imobiliária,WhatsApp,39,5.9
+429,2025-08-29,Grand Maré,Itapema,Cobertura,193.8,3220726.91,3193725.66,Financiamento,Eduardo Lima,Viva Imob,WhatsApp,45,4.7
+430,2025-08-30,Grand Maré,Itapema,3 Quartos,98.4,1788123.03,1749255.63,Parcelamento direto,Juliana Souza,Oceano Imobiliária,WhatsApp,27,4.7
+431,2025-08-30,Villa Portofino,Balneário Camboriú,3 Quartos,104.8,4055880.22,3998315.54,Financiamento,Gabriel Rocha,Sul Brasil Negócios,Indicação,26,6.0
+432,2025-08-31,Residencial Atlântico,Itapema,2 Quartos,83.1,1360887.84,1359096.81,Financiamento,Rafael Nunes,Viva Imob,Portal,92,4.8
+433,2025-09-01,Grand Maré,Itapema,3 Quartos,99.5,1922455.62,1875407.29,Parcelamento direto,Juliana Souza,Ponto Nobre,Stand,14,5.6
+434,2025-09-03,Mirante Sul,Porto Belo,3 Quartos,106.1,1368325.8,1347118.92,Financiamento,Helena Martins,Costa Sul Imobiliária,Indicação,22,4.8
+435,2025-09-07,Mirante Sul,Porto Belo,2 Quartos,80.6,899264.73,852397.81,Parcelamento direto,Helena Martins,Direto com Corretor,WhatsApp,40,3.5
+436,2025-09-14,Edifício Brisa,Itapema,2 Quartos,82.5,1236548.99,1222960.16,Financiamento,Carlos Mendes,Oceano Imobiliária,Indicação,14,4.8
+437,2025-09-16,Grand Maré,Itapema,Cobertura,175.9,2904154.85,2827075.29,Financiamento,Ana Oliveira,Atlântica Imóveis,Indicação,22,5.4
+438,2025-09-17,Mirante Sul,Porto Belo,3 Quartos,111.7,1332969.42,1283136.52,Financiamento,Eduardo Lima,Direto com Corretor,Indicação,13,3.6
+439,2025-09-21,Edifício Brisa,Itapema,2 Quartos,78.1,1161487.65,1081303.07,Parcelamento direto,Igor Pereira,Litoral Imóveis,Instagram,52,5.4
+440,2025-09-23,Villa Portofino,Balneário Camboriú,Cobertura,146.0,4603963.67,4547236.26,Financiamento,Gabriel Rocha,Prime Realty,Stand,11,5.7
+441,2025-09-23,Grand Maré,Itapema,2 Quartos,63.4,1276186.06,1193643.46,Parcelamento direto,Mariana Dias,Elite Imóveis,Instagram,50,5.1
+442,2025-09-25,Edifício Brisa,Itapema,2 Quartos,65.9,942785.88,912938.77,Financiamento,Gabriel Rocha,Direto com Corretor,Instagram,75,4.0
+443,2025-09-28,Villa Portofino,Balneário Camboriú,Cobertura,184.7,6390474.03,6273707.68,Financiamento,Ana Oliveira,Oceano Imobiliária,Stand,9,5.7
+444,2025-09-28,Mirante Sul,Porto Belo,3 Quartos,114.0,1424755.93,1338431.53,Parcelamento direto,Ana Oliveira,Litoral Imóveis,Indicação,40,5.0
+445,2025-09-30,Grand Maré,Itapema,Cobertura,147.8,2929110.8,2831706.2,Financiamento,Rafael Nunes,Oceano Imobiliária,Indicação,15,5.7
+446,2025-10-01,Ocean Tower,Balneário Camboriú,Cobertura,182.5,5370470.0,5369759.52,Financiamento,Mariana Dias,Direto com Corretor,Portal,1,3.5
+447,2025-10-02,Edifício Brisa,Itapema,1 Quarto,45.3,592032.39,577818.51,Financiamento,Daniela Costa,Prime Realty,Portal,66,4.8
+448,2025-10-04,Residencial Atlântico,Itapema,Studio,25.6,387656.43,386070.55,Financiamento,Eduardo Lima,Costa Sul Imobiliária,WhatsApp,33,4.7
+449,2025-10-07,Ocean Tower,Balneário Camboriú,3 Quartos,120.4,3314746.11,3222339.63,Financiamento,Ana Oliveira,Viva Imob,Portal,38,5.6
+450,2025-10-07,Villa Portofino,Balneário Camboriú,Cobertura,156.3,5401161.15,5399741.07,Financiamento,Rafael Nunes,Oceano Imobiliária,Indicação,13,4.8
+451,2025-10-08,Residencial Atlântico,Itapema,2 Quartos,61.9,980799.32,929585.08,Parcelamento direto,Helena Martins,Atlântica Imóveis,Indicação,42,5.8
+452,2025-10-10,Ocean Tower,Balneário Camboriú,3 Quartos,117.0,3179982.42,3108064.22,Financiamento,Nathan Ribeiro,Ponto Nobre,Indicação,34,4.9
+453,2025-10-12,Ocean Tower,Balneário Camboriú,3 Quartos,95.7,2599636.23,2577710.2,Financiamento,Mariana Dias,Viva Imob,Portal,49,4.6
+454,2025-10-13,Edifício Brisa,Itapema,2 Quartos,80.0,1163944.57,1056661.78,À vista,Paula Araújo,Costa Sul Imobiliária,Stand,11,5.0
+455,2025-10-13,Jardins de Itapema,Itapema,1 Quarto,46.4,509304.24,494868.78,Financiamento,Daniela Costa,Litoral Imóveis,Portal,40,5.2
+456,2025-10-13,Grand Maré,Itapema,Cobertura,196.2,3258937.53,3169981.13,Financiamento,Rafael Nunes,Costa Sul Imobiliária,Stand,5,4.5
+457,2025-10-20,Residencial Atlântico,Itapema,2 Quartos,72.9,1028627.97,946289.67,À vista,Juliana Souza,Viva Imob,Indicação,13,4.6
+458,2025-10-21,Ocean Tower,Balneário Camboriú,2 Quartos,75.0,2267521.4,2153724.29,Parcelamento direto,Ana Oliveira,Prime Realty,Indicação,6,5.5
+459,2025-10-23,Ocean Tower,Balneário Camboriú,Cobertura,152.2,4348010.72,4321456.47,Financiamento,Bruno Santos,Atlântica Imóveis,Portal,64,5.9
+460,2025-10-23,Residencial Atlântico,Itapema,2 Quartos,66.4,972851.45,905220.69,Parcelamento direto,Igor Pereira,Atlântica Imóveis,Indicação,20,4.7
+461,2025-10-29,Villa Portofino,Balneário Camboriú,Cobertura,158.3,5975776.01,5721076.08,Parcelamento direto,Daniela Costa,Prime Realty,Stand,21,4.5
+462,2025-10-30,Villa Portofino,Balneário Camboriú,Cobertura,191.8,7152173.37,7078022.05,Financiamento,Daniela Costa,Atlântica Imóveis,WhatsApp,26,5.3
+463,2025-10-30,Ocean Tower,Balneário Camboriú,3 Quartos,120.4,3043870.83,2985933.23,Financiamento,Mariana Dias,Litoral Imóveis,Stand,24,4.9
+464,2025-11-01,Mirante Sul,Porto Belo,2 Quartos,66.3,857283.63,848472.27,Financiamento,Mariana Dias,Prime Realty,WhatsApp,52,5.5
+465,2025-11-04,Villa Portofino,Balneário Camboriú,3 Quartos,105.2,3986191.55,3934924.86,Financiamento,Helena Martins,Oceano Imobiliária,Indicação,26,4.6
+466,2025-11-05,Residencial Atlântico,Itapema,1 Quarto,50.3,822103.91,800402.32,Financiamento,Paula Araújo,Costa Sul Imobiliária,Stand,9,5.6
+467,2025-11-18,Residencial Atlântico,Itapema,1 Quarto,42.7,609145.98,588532.13,Financiamento,Ana Oliveira,Viva Imob,Stand,17,5.9
+468,2025-11-22,Edifício Brisa,Itapema,1 Quarto,51.0,668874.24,650568.87,Parcelamento direto,Gabriel Rocha,Prime Realty,Instagram,74,5.0
+469,2025-11-23,Mirante Sul,Porto Belo,1 Quarto,46.8,541688.73,530707.72,Financiamento,Carlos Mendes,Oceano Imobiliária,WhatsApp,28,4.5
+470,2025-11-24,Edifício Brisa,Itapema,2 Quartos,67.5,951754.77,936587.53,Financiamento,Mariana Dias,Costa Sul Imobiliária,Portal,60,5.4
+471,2025-11-24,Villa Portofino,Balneário Camboriú,Cobertura,142.8,5347869.99,5130504.78,Parcelamento direto,Paula Araújo,Prime Realty,Indicação,29,4.9
+472,2025-11-26,Villa Portofino,Balneário Camboriú,3 Quartos,126.3,4054427.13,3719835.42,À vista,Igor Pereira,Oceano Imobiliária,Stand,30,5.4
+473,2025-11-28,Mirante Sul,Porto Belo,1 Quarto,42.3,552103.74,549339.46,Financiamento,Eduardo Lima,Elite Imóveis,Stand,13,5.3
+474,2025-11-28,Edifício Brisa,Itapema,2 Quartos,73.1,969894.47,934507.9,Financiamento,Fernanda Alves,Oceano Imobiliária,Stand,17,5.5
+475,2025-11-29,Jardins de Itapema,Itapema,Studio,31.9,353989.13,350466.75,Financiamento,Lucas Ferreira,Costa Sul Imobiliária,Stand,10,5.3
+476,2025-11-30,Edifício Brisa,Itapema,2 Quartos,84.4,1054718.53,992125.24,À vista,Paula Araújo,Sul Brasil Negócios,Portal,75,5.4
+477,2025-11-30,Mirante Sul,Porto Belo,2 Quartos,65.0,854105.97,845166.38,Financiamento,Fernanda Alves,Oceano Imobiliária,Stand,13,5.9
+478,2025-12-01,Villa Portofino,Balneário Camboriú,3 Quartos,103.8,4031693.56,3932078.81,Financiamento,Eduardo Lima,Prime Realty,WhatsApp,17,5.7
+479,2025-12-03,Edifício Brisa,Itapema,2 Quartos,61.5,949171.94,886926.3,Parcelamento direto,Lucas Ferreira,Sul Brasil Negócios,Stand,21,5.5
+480,2025-12-03,Edifício Brisa,Itapema,2 Quartos,74.5,1054165.13,1038204.29,Financiamento,Juliana Souza,Prime Realty,Stand,14,5.1
+481,2025-12-05,Edifício Brisa,Itapema,1 Quarto,49.7,707568.51,649065.82,À vista,Ana Oliveira,Prime Realty,Stand,24,5.5
+482,2025-12-07,Edifício Brisa,Itapema,2 Quartos,67.4,832910.78,825991.16,Financiamento,Rafael Nunes,Direto com Corretor,Indicação,26,3.0
+483,2025-12-09,Jardins de Itapema,Itapema,Studio,29.5,389548.24,386612.2,Financiamento,Rafael Nunes,Sul Brasil Negócios,Portal,65,4.8
+484,2025-12-11,Residencial Atlântico,Itapema,2 Quartos,78.9,1078761.98,1039304.73,Financiamento,Gabriel Rocha,Costa Sul Imobiliária,Stand,12,4.7
+485,2025-12-14,Edifício Brisa,Itapema,1 Quarto,48.2,615202.32,598152.71,Financiamento,Juliana Souza,Costa Sul Imobiliária,WhatsApp,47,4.6
+486,2025-12-16,Mirante Sul,Porto Belo,2 Quartos,65.9,758320.48,738939.27,Financiamento,Juliana Souza,Direto com Corretor,Portal,62,4.3
+487,2025-12-17,Residencial Atlântico,Itapema,2 Quartos,62.8,1032072.19,1000998.73,Parcelamento direto,Igor Pereira,Costa Sul Imobiliária,Indicação,32,5.5
+488,2025-12-19,Ocean Tower,Balneário Camboriú,Cobertura,175.1,5402807.69,5217170.65,Parcelamento direto,Juliana Souza,Viva Imob,Indicação,14,5.9
+489,2025-12-20,Edifício Brisa,Itapema,2 Quartos,66.2,836651.43,799042.11,Parcelamento direto,Gabriel Rocha,Oceano Imobiliária,Portal,75,5.7
+490,2025-12-20,Residencial Atlântico,Itapema,2 Quartos,64.8,1017210.35,966412.77,Parcelamento direto,Carlos Mendes,Oceano Imobiliária,Indicação,21,5.0
+491,2025-12-21,Grand Maré,Itapema,3 Quartos,94.2,1856896.57,1741106.68,Parcelamento direto,Bruno Santos,Oceano Imobiliária,WhatsApp,38,5.5
+492,2025-12-21,Ocean Tower,Balneário Camboriú,3 Quartos,98.7,2507664.98,2435978.72,Parcelamento direto,Eduardo Lima,Ponto Nobre,Stand,27,4.6
+493,2025-12-22,Villa Portofino,Balneário Camboriú,Cobertura,159.1,5117890.23,4916179.56,Financiamento,Nathan Ribeiro,Atlântica Imóveis,Indicação,26,4.6
+494,2025-12-22,Villa Portofino,Balneário Camboriú,Cobertura,127.9,4768117.81,4517573.09,Parcelamento direto,Nathan Ribeiro,Oceano Imobiliária,WhatsApp,23,4.8
+495,2025-12-23,Edifício Brisa,Itapema,1 Quarto,42.4,638834.73,618226.22,Financiamento,Mariana Dias,Viva Imob,WhatsApp,46,5.2
+496,2025-12-23,Grand Maré,Itapema,2 Quartos,62.5,1140626.4,1109546.98,Financiamento,Carlos Mendes,Litoral Imóveis,Instagram,84,5.5
+497,2025-12-26,Grand Maré,Itapema,Cobertura,158.0,3046166.17,2939863.13,Financiamento,Gabriel Rocha,Ponto Nobre,Instagram,102,5.6
+498,2025-12-26,Villa Portofino,Balneário Camboriú,3 Quartos,99.6,3717686.46,3677930.55,Financiamento,Paula Araújo,Oceano Imobiliária,Instagram,28,5.5
+499,2025-12-28,Edifício Brisa,Itapema,2 Quartos,81.8,1013652.63,918185.54,À vista,Rafael Nunes,Atlântica Imóveis,Instagram,69,4.6
+500,2025-12-28,Residencial Atlântico,Itapema,Studio,33.7,547999.03,525415.73,Parcelamento direto,Bruno Santos,Ponto Nobre,Stand,17,5.6
